@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * BetterWorks MCP Server
+ * Betterworks MCP Server
  *
- * Exposes all major BetterWorks API endpoints as MCP tools.
+ * Exposes all major Betterworks API endpoints as MCP tools.
  * Set BETTERWORKS_API_TOKEN environment variable before starting.
  */
 
@@ -12,7 +12,7 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { BetterWorksClient } from "./client.js";
+import { BetterworksClient } from "./client.js";
 
 const apiToken = process.env.BETTERWORKS_API_TOKEN;
 if (!apiToken) {
@@ -20,7 +20,7 @@ if (!apiToken) {
   process.exit(1);
 }
 
-const client = new BetterWorksClient({ apiToken });
+const client = new BetterworksClient({ apiToken });
 
 const server = new Server(
   { name: "betterworks-mcp", version: "1.0.0" },

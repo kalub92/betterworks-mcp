@@ -1,7 +1,7 @@
 {
   "name": "betterworks-mcp",
   "version": "1.0.0",
-  "description": "MCP server for the BetterWorks API",
+  "description": "MCP server for the Betterworks API",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
