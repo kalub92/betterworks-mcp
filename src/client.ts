@@ -1,17 +1,17 @@
 /**
- * BetterWorks API client
+ * Betterworks API client
  */
 
-export interface BetterWorksConfig {
+export interface BetterworksConfig {
   apiToken: string;
   baseUrl?: string;
 }
 
-export class BetterWorksClient {
+export class BetterworksClient {
   private apiToken: string;
   private baseUrl: string;
 
-  constructor(config: BetterWorksConfig) {
+  constructor(config: BetterworksConfig) {
     this.apiToken = config.apiToken;
     this.baseUrl = config.baseUrl ?? "https://app.betterworks.com";
   }
@@ -51,7 +51,7 @@ export class BetterWorksClient {
     if (!response.ok) {
       const errorText = await response.text().catch(() => "Unknown error");
       throw new Error(
-        `BetterWorks API error ${response.status}: ${errorText}`
+        `Betterworks API error ${response.status}: ${errorText}`
       );
     }
 

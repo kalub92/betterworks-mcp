@@ -1,6 +1,6 @@
-# BetterWorks MCP Server
+# Betterworks MCP Server
 
-An MCP (Model Context Protocol) server that exposes the full [BetterWorks API](https://app.betterworks.com/openapi/) as tools.
+An MCP (Model Context Protocol) server that exposes the full [Betterworks API](https://app.betterworks.com/openapi/) as tools.
 
 ## Setup
 
@@ -11,7 +11,7 @@ npm run build
 
 ## Configuration
 
-Set the `BETTERWORKS_API_TOKEN` environment variable to your BetterWorks API token.
+Set the `BETTERWORKS_API_TOKEN` environment variable to your Betterworks API token.
 
 ```bash
 export BETTERWORKS_API_TOKEN=your_api_token_here
